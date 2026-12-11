@@ -50,6 +50,8 @@ Data Engineering · Intelligence Artificielle · Software Engineering
 ## Me contacter
 
 - 💼 GitHub : [@taphacoobams](https://github.com/taphacoobams)
+- 🔗 LinkedIn : [mmsambe](https://linkedin.com/in/mmsambe)
+- 📧 E-mail : [moustaphasamb719@gmail.com](mailto:moustaphasamb719@gmail.com)
 
 ---
 
